@@ -1,6 +1,10 @@
 <h1 align="center">Hi 👋, I'm Anthony Barrantes</h1>
 <h3 align="center">A passionate Software Engineer and Fullstack Developer</h3>
 
+<p align="center">
+  Computer Science student at the University of Costa Rica with a strong passion for modern web application development and software engineering. I possess hands-on experience in full-stack development, including frontend, backend, and quality assurance (QA), complemented by a previous technical background in accounting and finance. I am characterized by my fast-learning ability, leadership in collaborative environments, and a constant focus on creating efficient and scalable solutions using technologies such as React, Next.js, and .NET, always seeking to provide value to innovative projects through effective technical communication and dedicated teamwork.
+</p>
+
 <p align="left"> <img src="https://komarev.com/ghpvc/?username=tonybrts&label=Profile%20views&color=0e75b6&style=flat" alt="tonybrts" /> </p>
 
 - 🔭 I’m currently working on [Bobcats - Ecommerce](https://github.com/TonyBrTs/Bobcats-Ecommerce)
